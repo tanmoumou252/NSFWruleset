@@ -1,5 +1,5 @@
 # NAME: AI ruleset
-# UPDATED: 2026年6月26日
+# UPDATED: 2026年7月4日
 
 payload:
 #anthropic
@@ -127,5 +127,5 @@ payload:
   - DOMAIN-SUFFIX,xiaomimimo.com
 
 #cerebras
- - DOMAIN-SUFFIX,cerebras.ai
- - DOMAIN-SUFFIX,api.cerebras.ai
+  - DOMAIN-SUFFIX,cerebras.ai
+  - DOMAIN-SUFFIX,api.cerebras.ai
